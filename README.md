@@ -256,4 +256,4 @@ powershell -File tools\publish-via-api.ps1 -Owner <用户名> -Repo <仓库名>
 - 仅供**单机**学习与个人使用；请勿在联机对战中影响他人体验。
 - 修改存档有风险，建议先备份。
 - 本项目与 Larian Studios、Norbyte 均无隶属关系。
-- 协议：[MIT](LICENSE)
+- 协议：[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，源码可用协议）

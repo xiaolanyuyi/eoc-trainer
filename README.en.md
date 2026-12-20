@@ -279,4 +279,4 @@ because GitHub trims leading/trailing whitespace from commit messages.
   in multiplayer.
 - Editing saves carries risk — keep a backup.
 - Not affiliated with Larian Studios or Norbyte.
-- License: [MIT](LICENSE)
+- License: [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License, source-available)
